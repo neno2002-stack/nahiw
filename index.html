@@ -1,0 +1,1065 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>NONE | Natural Body Care</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Cairo:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+
+
+
+</head>
+
+<body>
+
+    <!-- TOP MOVING BAR -->
+
+    <div class="top-bar">
+        <div class="marquee">
+
+        </div>
+    </div>
+
+    <!-- NAVBAR -->
+
+    <nav class="navbar">
+
+        <div class="brand">
+            <div class="brand-icon">✿</div>
+            <h1>NONE</h1>
+        </div>
+
+        <div class="nav-actions">
+
+            <button class="menu-btn" onclick="toggleMenu()">
+      ☰
+    </button>
+
+            <button class="sign-btn" onclick="openLogin()">
+      Sign In ↗
+    </button>
+
+        </div>
+
+        <div class="menu" id="menu">
+
+            <a href="#home" onclick="closeMenu()">Home</a>
+
+            <a href="#collection" onclick="closeMenu()">collection</a>
+
+            <a href="#about" onclick="closeMenu()">About Us</a>
+
+            <a href="#Products" onclick="closeMenu()">Products </a>
+
+            <a href="#contact" onclick="closeMenu()">Contact</a>
+
+        </div>
+
+    </nav>
+
+    <!-- PAGE ONE -->
+
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <div class="hero-small">
+                A LITTLE RITUAL, A LOT OF CARE
+            </div>
+
+            <h2>
+                Nature's<br> touch.
+                <span>Your<br>daily<br>glow.</span>
+            </h2>
+
+            <p>
+                Thoughtfully crafted body care made to turn everyday moments into a softer, more beautiful ritual. Simple ingredients. Comforting textures. A little luxury, every day.
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="#about" class="hero-btn primary">
+        DISCOVER MORE ↗
+      </a>
+
+                <a href="#counter" class="hero-btn secondary">
+        OUR STORY
+      </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- PAGE TWO: COUNTERS -->
+
+    <section class="counter-section" id="counter">
+
+        <div class="section-heading">
+
+            <span>THE NONE EXPERIENCE</span>
+
+            <h2>Our Little World</h2>
+
+            <div class="line"></div>
+
+            <p>Every detail is made with care and love.</p>
+
+        </div>
+
+        <div class="counter-grid">
+
+            <div class="counter">
+                <h3 class="count" data-target="10">0</h3>
+                <p>PRODUCTS</p>
+            </div>
+
+            <div class="counter">
+                <h3 class="count" data-target="500">0</h3>
+                <p>HAPPY CUSTOMERS</p>
+            </div>
+
+            <div class="counter">
+                <h3 class="count" data-target="100">0</h3>
+                <p>PURE CARE %</p>
+            </div>
+
+            <div class="counter">
+                <h3 class="count" data-target="5">0</h3>
+                <p>COLLECTIONS</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- PAGE THREE: ABOUT -->
+
+    <section class="about-section">
+
+        <div class="about-container">
+
+            <!-- GEOMETRIC IMAGE -->
+
+            <div class="image-area">
+
+                <div class="image-decoration"></div>
+
+                <div class="image-frame">
+
+                    <img src="2.jpg" alt="NONE Natural Body Care">
+
+                </div>
+
+            </div>
+
+            <!-- TEXT -->
+
+            <div class="about-content">
+
+                <span class="tag">
+        OUR PHILOSOPHY
+      </span>
+
+                <h2>
+                    A softer way<br> to <em>care for you.</em>
+                </h2>
+
+                <p>
+                    At NONE, we believe that body care is more than a daily routine. It is a moment of calm, comfort and appreciation for yourself.
+                </p>
+
+                <p>
+                    Our collection brings together carefully selected ingredients, beautiful textures and thoughtful details to make every moment feel special.
+                </p>
+
+                <ul class="features">
+
+                    <li>
+                        <span class="check">✓</span> Carefully selected ingredients
+                    </li>
+
+                    <li>
+                        <span class="check">✓</span> Gentle body care collection
+                    </li>
+
+                    <li>
+                        <span class="check">✓</span> Beautiful and thoughtful details
+                    </li>
+
+                    <li>
+                        <span class="check">✓</span> A little luxury in every ritual
+                    </li>
+
+                </ul>
+
+                <a href="#contact" class="about-btn">
+        EXPLORE NONE ↗
+      </a>
+
+
+
+    </section>
+
+
+
+
+
+
+
+
+
+    <!-- SIGN IN WINDOW -->
+
+    <div class="modal" id="loginModal">
+
+        <div class="modal-box">
+
+            <span class="close" onclick="closeLogin()">×</span>
+
+            <h2>NONE</h2>
+
+            <p>Welcome to your little ritual.</p>
+
+            <form onsubmit="login(event)">
+
+                <input type="text" placeholder="Your Name" required>
+
+                <input type="email" placeholder="Email Address" required>
+
+                <input type="password" placeholder="Password" required minlength="6">
+
+                <button type="submit">SIGN IN ↗</button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+
+    <section class="collection" id="collection">
+
+        <!-- العنوان -->
+        <header class="heading">
+            <h1>THE SHEA COLLECTION</h1>
+            <div class="heading-line"></div>
+            <p> Natural Beauty Begins With a shea Flower</p>
+        </header>
+
+        <!-- رمز زهرة الشيا -->
+        <div class="flower-section">
+            <div class="flower-symbol">✿</div>
+            <h2>SHEA FLOWER</h2>
+            <p>Pure Nature · Natural Beauty</p>
+        </div>
+
+        <!-- المنتجات -->
+        <div class="slider">
+
+            <div class="slide active">
+                <div class="image-box">
+                    <img src="5.jpg" alt="Body Wash">
+                </div>
+                <div class="info">
+                    <span class="number">01 / 06</span>
+                    <h2>Body Wash </h2>
+
+                    <p> A gentle body wash formula that cleanses the skin while leaving it feeling fresh, soft, and refreshed.</p>
+                    <div class="detail">Natural Care · Pure Nature</div>
+                    <button> Discover  Products</button>
+                </div>
+            </div>
+
+            <div class="slide">
+                <div class="image-box">
+                    <img src="7.jpg" alt="Shea Soap">
+                </div>
+                <div class="info">
+                    <span class="number">02 / 06</span>
+                    <h2>Shea Soap</h2>
+
+                    <p> Gentle cleansing with delicate touches inspired by nature.</p>
+                    <div class="detail">Gentle Cleaning · Natural Care</div>
+                    <button> Discover  Products</button>
+                </div>
+            </div>
+
+            <div class="slide">
+                <div class="image-box">
+                    <img src="2.jpg" alt="Body Scrub">
+                </div>
+                <div class="info">
+                    <span class="number">03 / 06</span>
+                    <h2>Body Scrub</h2>
+
+                    <p>A body scrub with natural touches that helps remove dead skin cells, leaving your skin feeling soft, smooth, and refreshed </p>
+                    <div class="detail">Soft Skin · Body Care</div>
+                    <button> Discover  Products</button>
+                </div>
+            </div>
+
+            <div class="slide">
+                <div class="image-box">
+                    <img src="19.jpg" alt="Body Balm">
+                </div>
+                <div class="info">
+                    <span class="number">04 / 06</span>
+                    <h2>Body Balm </h2>
+
+                    <p> A rich balm infused with Shea Butter to nourish and care for dry areas, leaving the skin feeling soft and smooth</p>
+                    <div class="detail">Daily Routine · Fresh Care</div>
+                    <button> Discover  Products</button>
+                </div>
+            </div>
+
+            <div class="slide">
+                <div class="image-box">
+                    <img src="4.jpg" alt="Body Cream">
+                </div>
+                <div class="info">
+                    <span class="number">05 / 06</span>
+                    <h2>Body Cream</h2>
+
+                    <p>A body cream with a smooth, creamy texture to complete your daily skincare routine and leave your skin feeling soft and nourished</p>
+
+                    <div class="detail">Deep Moisture · Soft Touch</div>
+                    <button> Discover  Products</button>
+                </div>
+            </div>
+
+            <div class="slide">
+                <div class="image-box">
+                    <img src="12.jpg" alt="Body Oil">
+                </div>
+                <div class="info">
+                    <span class="number">06 / 06</span>
+                    <h2>Body Oil</h2>
+
+                    <p> A body oil with a silky touch to complete your daily skincare routine and leave your skin feeling beautifully soft and smooth.</p>
+                    <div class="detail">Natural Touch · Body Ritual</div>
+                    <button> Discover  Products</button>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- نقاط التنقل فقط -->
+        <div class="dots">
+            <button class="dot active" onclick="showSlide(0)" aria-label="المنتج الأول"></button>
+            <button class="dot" onclick="showSlide(1)" aria-label="المنتج الثاني"></button>
+            <button class="dot" onclick="showSlide(2)" aria-label="المنتج الثالث"></button>
+            <button class="dot" onclick="showSlide(3)" aria-label="المنتج الرابع"></button>
+            <button class="dot" onclick="showSlide(4)" aria-label="المنتج الخامس"></button>
+            <button class="dot" onclick="showSlide(5)" aria-label="المنتج السادس"></button>
+        </div>
+
+    </section>
+    <br>
+    <br>
+    <br>
+    <br>
+    <header>
+        <div class="top-line"></div>
+        <h1>Shea Products</h1>
+        <p>NATURAL BEAUTY • PURE CARE</p>
+
+
+
+
+    </header>
+
+    <!-- البحث -->
+
+    <br>
+    <br>
+    <br>
+    <br>
+    <!-- المنتجات -->
+
+    <section class="products" id="Products">
+
+        <div class="product">
+            <div class="frame">
+                <img src="20.jpg" alt="ليفة للجسم ">
+                <div class="actions">
+                    <button onclick="addProduct(this)">+</button>
+                    <button onclick="favorite(this)">♡</button>
+                </div>
+            </div>
+            <div class="details">
+                <h2>Body Loofah</h2>
+                <p> Soft Care Bath Loofah</p>
+                <span class="price">25 LYD</span>
+            </div>
+        </div>
+
+        <div class="product">
+            <div class="frame">
+                <img src="7.jpg" alt="صابون طبيعي">
+                <div class="actions">
+                    <button onclick="addProduct(this)">+</button>
+                    <button onclick="favorite(this)">♡</button>
+                </div>
+            </div>
+            <div class="details">
+                <h2>Natural Soap</h2>
+                <p>Gentle Refreshing Soap</p>
+                <span class="price">15 LYD</span>
+            </div>
+        </div>
+
+        <div class="product">
+            <div class="frame">
+                <img src="4.jpg" alt="كريم الجسم">
+                <div class="actions">
+                    <button onclick="addProduct(this)">+</button>
+                    <button onclick="favorite(this)">♡</button>
+                </div>
+            </div>
+            <div class="details">
+                <h2>Body Cream</h2>
+                <p> Moistuizing Cream for Soft Skin</p>
+                <span class="price">30 LYD</span>
+            </div>
+        </div>
+
+        <div class="product">
+            <div class="frame">
+                <img src="2.jpg" alt="مقشر الجسم">
+                <div class="actions">
+                    <button onclick="addProduct(this)">+</button>
+                    <button onclick="favorite(this)">♡</button>
+                </div>
+            </div>
+            <div class="details">
+                <h2>Body Scrub</h2>
+                <p> Deep Cleansing Scrub</p>
+                <span class="price">22 LYD</span>
+            </div>
+        </div>
+
+        <div class="product">
+            <div class="frame">
+                <img src="12.jpg" alt="زيت الجسم">
+                <div class="actions">
+                    <button onclick="addProduct(this)">+</button>
+                    <button onclick="favorite(this)">♡</button>
+                </div>
+            </div>
+            <div class="details">
+                <h2>Body Oil</h2>
+                <p>Natural Oil for Softness</p>
+                <span class="price">28 LYD</span>
+            </div>
+        </div>
+
+        <div class="product">
+            <div class="frame">
+                <img src="5.jpg" alt="غسول الجسم">
+                <div class="actions">
+                    <button onclick="addProduct(this)">+</button>
+                    <button onclick="favorite(this)">♡</button>
+                </div>
+            </div>
+            <div class="details">
+                <h2>Body Wash</h2>
+                <p> Refreshing Body Wash</p>
+                <span class="price">20 LYD</span>
+            </div>
+        </div>
+
+        <div class="product">
+            <div class="frame">
+                <img src="19.jpg" alt="بلسم الجسم">
+                <div class="actions">
+                    <button onclick="addProduct(this)">+</button>
+                    <button onclick="favorite(this)">♡</button>
+                </div>
+            </div>
+            <div class="details">
+                <h2>Body Balm</h2>
+                <p> Balm for Dry Skin Care</p>
+                <span class="price">27 LYD</span>
+            </div>
+        </div>
+
+        <div class="product">
+            <div class="frame">
+                <img src="11.jpg" alt="مجموعة الشيا">
+                <div class="actions">
+                    <button onclick="addProduct(this)">+</button>
+                    <button onclick="favorite(this)">♡</button>
+                </div>
+            </div>
+            <div class="details">
+                <h2>Shea Gift Set</h2>
+                <p> Natural Shea Butter skincare collection</p>
+                <span class="price">65 LYD</span>
+            </div>
+        </div>
+        <div class="product">
+            <div class="frame">
+                <img src="1796843558526.jpg" alt="مجموعة الشيا">
+                <div class="actions">
+                    <button onclick="addProduct(this)">+</button>
+                    <button onclick="favorite(this)">♡</button>
+                </div>
+            </div>
+            <div class="details">
+                <h2>Shea Bag</h2>
+                <p>Bag Shea collection</p>
+                <span class="price">65 LYD</span>
+            </div>
+        </div>
+
+    </section>
+    <section class="reviews-magazine">
+
+        <!-- العنوان -->
+
+        <div class="magazine-header">
+
+            <p class="small-title">
+                CUSTOMER STORIES
+            </p>
+
+            <h1>
+                Stories <span>Experience</span>
+            </h1>
+
+            <div class="title-decoration">
+                <span></span>
+                <i>❀</i>
+                <span></span>
+            </div>
+
+            <p class="header-description">
+                Because the most beautiful thing about our products is the lasting impression they leave on you.
+            </p>
+
+        </div>
+
+
+        <!-- آراء العملاء -->
+
+        <div class="magazine-grid">
+
+            <!-- الرأي الأول -->
+
+            <div class="review-card">
+
+                <div class="customer">
+
+                    <img src="15.jpg">
+
+                    <div class="customer-info">
+                        <h3>Sarah Mohammed</h3>
+                        <p>Distinguished Customer</p>
+                    </div>
+
+                </div>
+
+                <div class="stars">★★★★★</div>
+
+                <div class="quote">“</div>
+
+                <p class="review-text">
+                    One of the best skincare products I have ever tried. The texture is soft, the quality is amazing, and my experience has been wonderful.
+
+
+                </p>
+
+            </div>
+
+
+            <!-- الرأي الثاني -->
+
+            <div class="review-card featured tall">
+
+                <div class="customer">
+
+                    <img src="16.jpg">
+
+                    <div class="customer-info">
+                        <h3>Reem Ali </h3>
+                        <p> Shea Butter Lovers</p>
+                    </div>
+
+                </div>
+
+                <div class="stars">★★★★★</div>
+
+                <div class="quote">“</div>
+
+                <p class="review-text">
+                    A beautiful experience from the first moment. I loved the elegant packaging, the natural ingredients, and the attention to every detail.
+
+
+                </p>
+
+            </div>
+
+
+            <!-- الرأي الثالث -->
+
+            <div class="review-card">
+
+                <div class="customer">
+
+                    <img src="17.jpg">
+
+                    <div class="customer-info">
+                        <h3>Nour Al-Hadi </h3>
+                        <p> Happy Customer</p>
+                    </div>
+
+                </div>
+
+                <div class="stars">★★★★★</div>
+
+                <div class="quote">“</div>
+
+                <p class="review-text">
+                    I love how gentle and natural these products feel. The quality is excellent, and every product feels special.
+
+
+                </p>
+
+            </div>
+
+
+            <!-- الرأي الرابع -->
+
+            <div class="review-card wide">
+
+                <div class="customer">
+
+                    <img src="14.jpg">
+
+                    <div class="customer-info">
+                        <h3>Maryam Khaled </h3>
+                        <p> Long time customer</p>
+                    </div>
+
+                </div>
+
+                <div class="stars">★★★★★</div>
+
+                <div class="quote">“</div>
+
+                <p class="review-text">
+                    The products exceeded my expectations. Beautiful presentation, wonderful quality, and a lovely shopping experience.
+
+
+                </p>
+
+            </div>
+
+
+            <!-- الرأي الخامس -->
+
+            <div class="review-card">
+
+                <div class="customer">
+
+                    <img src="1795203629903.jpg">
+
+                    <div class="customer-info">
+                        <h3>Aya Mustafa </h3>
+                        <p>special customer</p>
+                    </div>
+
+                </div>
+
+                <div class="stars">★★★★★</div>
+
+                <div class="quote">“</div>
+
+                <p class="review-text">
+                    I truly enjoyed trying these products. Everything feels carefully made with love and attention. Highly recommended
+                </p>
+
+            </div>
+
+
+
+
+
+
+    </section>
+    <section class="shea-page" id="about">
+
+        <div class="corner top"></div>
+        <div class="corner bottom"></div>
+
+        <!-- العنوان -->
+
+        <div class="heading">
+
+            <div class="gold-divider">
+                <span class="line"></span>
+                <span class="flower">❀</span>
+                <span class="line"></span>
+            </div>
+
+            <h1>PURE SHEA</h1>
+
+            <p>NATURAL BEAUTY & CARE</p>
+
+        </div>
+
+        <!-- المحتوى -->
+
+        <div class="main-content">
+
+            <!-- الصور الهندسية -->
+
+            <div class="photo-area">
+
+                <div class="side-line"></div>
+                <div class="side-line-two"></div>
+
+                <div class="photo photo-one">
+
+                    <img src="10.jpg">
+
+                </div>
+
+                <div class="photo photo-two">
+
+                    <img src="9.jpg">
+
+                </div>
+
+            </div>
+
+            <!-- الكلام -->
+
+            <div class="info">
+
+                <div class="eyebrow">
+                    NATURAL ORIGIN
+                </div>
+
+                <h2>
+                    The Secret of Beauty<br>Begins Whith Nature
+                </h2>
+
+                <p>
+                    We believe thattrue skincare beings whith nature. Thatis Whychose sheaButter as the Foundation ofour product,With its rich formul and soft texture that provide your skin Whit exceptional care
+                </p>
+
+                <p>
+                    We create our products whit passion to offer you moments of comfort and beauty,combining simplicity,elegance and natural details.
+                </p>
+                <p>
+                    We craft our products whith love to bring you natural beauty and freshness every day.
+                </p>
+
+
+    </section>
+
+    <!-- ================= PRODUCTS SECTION ================= -->
+
+    <section class="extra-page products-extra" id="our-products">
+
+        <div class="extra-heading">
+            <h2> Products</h2>
+            <div class="gold-decoration">
+                <span></span><b>✿</b><span></span>
+            </div>
+            <p>NATURAL BEAUTY • PURE CARE</p>
+        </div>
+
+        <div class="extra-products">
+
+            <div class="extra-product">
+                <img src="5.jpg" alt="Shea Butter">
+                <div class="extra-product-info">
+                    <h3>Body Wash</h3>
+                    <p>Natural care for your everyday beauty routine.</p>
+                    <ul>
+                        <li>Natural ingredients</li>
+                        <li>Rich creamy texture</li>
+                        <li>Daily body care</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="extra-product">
+                <img src="4.jpg" alt="Shea Cream">
+                <div class="extra-product-info">
+                    <h3>Shea Body Cream</h3>
+                    <p>A luxurious touch for your skincare collection.</p>
+                    <ul>
+                        <li>Gentle skincare</li>
+                        <li>Soft skin feel</li>
+                        <li>Beautiful texture</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="extra-product">
+                <img src="12.jpg" alt="Shea Oil">
+                <div class="extra-product-info">
+                    <h3>Shea Body Oil</h3>
+                    <p>A special addition to your natural beauty routine.</p>
+                    <ul>
+                        <li>Silky finish</li>
+                        <li>Easy application</li>
+                        <li>Everyday care</li>
+                    </ul>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- ================= DIGITAL CERTIFICATE ================= -->
+
+    <section class="extra-page certificate-extra" id="certificate">
+
+        <div class="extra-heading">
+            <h2>Digital Certificate</h2>
+            <div class="gold-decoration">
+                <span></span><b>✿</b><span></span>
+            </div>
+            <p>QUALITY • TRUST • ELEGANCE</p>
+        </div>
+
+        <div class="digital-certificate">
+            <div class="certificate-inner">
+
+                <span class="certificate-flower">✿</span>
+
+                <p class="certificate-small">SHEA BEAUTY COLLECTION</p>
+
+                <h2>Certificate of Quality</h2>
+
+                <div class="certificate-line"></div>
+
+                <p>
+                    This certificate represents our dedication to quality, care and natural beauty.
+                </p>
+
+                <h3>Natural Shea Collection</h3>
+
+                <p>
+                    Inspired by nature and created with care.
+                </p>
+
+                <div class="certificate-sign">
+                    <span>Shea Beauty</span>
+                    <small>QUALITY & CARE</small>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ================= WHY CHOOSE US ================= -->
+
+    <section class="extra-page benefits-extra" id="why-us">
+
+        <div class="extra-heading">
+            <h2>Why Choose Us</h2>
+            <div class="gold-decoration">
+                <span></span><b>✿</b><span></span>
+            </div>
+            <p>THE BEAUTY OF NATURAL CARE</p>
+        </div>
+
+        <div class="extra-benefits">
+
+            <div class="extra-benefit">
+                <span>✧</span>
+                <h3>Natural Beauty</h3>
+                <p>Inspired by nature and simple beauty.</p>
+            </div>
+
+            <div class="extra-benefit">
+                <span>❀</span>
+                <h3>Pure Ingredients</h3>
+                <p>Carefully selected ingredients.</p>
+            </div>
+
+            <div class="extra-benefit">
+                <span>◇</span>
+                <h3>High Quality</h3>
+                <p>Attention to every little detail.</p>
+            </div>
+
+            <div class="extra-benefit">
+                <span>♡</span>
+                <h3>Customer Care</h3>
+                <p>Your satisfaction is important to us.</p>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- ================= HOW TO ORDER ================= -->
+
+    <section class="extra-page order-extra" id="how-to-order">
+
+        <div class="extra-heading">
+            <h2>How To Order</h2>
+            <div class="gold-decoration">
+                <span></span><b>✿</b><span></span>
+            </div>
+            <p>YOUR SHOPPING JOURNEY</p>
+        </div>
+
+        <div class="extra-steps">
+
+            <div class="extra-step">
+                <span>01</span>
+                <div>
+                    <h3>Choose Your Product</h3>
+                    <p>Explore our collection and choose your favorite product.</p>
+                </div>
+            </div>
+
+            <div class="extra-step">
+                <span>02</span>
+                <div>
+                    <h3>Send Your Order</h3>
+                    <p>Contact us and share your selected products.</p>
+                </div>
+            </div>
+
+            <div class="extra-step">
+                <span>03</span>
+                <div>
+                    <h3>Confirm Your Order</h3>
+                    <p>Review your order details with our team.</p>
+                </div>
+            </div>
+
+            <div class="extra-step">
+                <span>04</span>
+                <div>
+                    <h3>Receive Your Order</h3>
+                    <p>Enjoy your shopping experience with Shea Beauty.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- ================= FEEDBACK ================= -->
+
+    <section class="extra-page feedback-extra" id="feedback">
+
+        <div class="extra-heading">
+            <h2>Send Your Feedback</h2>
+            <div class="gold-decoration">
+                <span></span><b>✿</b><span></span>
+            </div>
+            <p>YOUR OPINION MATTERS</p>
+        </div>
+
+        <div class="feedback-design">
+
+            <div class="feedback-title">
+                <span>✧</span>
+                <h3>Share Your Thoughts</h3>
+                <p>We would love to hear from you.</p>
+            </div>
+
+            <form class="extra-feedback-form" onsubmit="sendExtraFeedback(event)">
+
+                <input type="text" placeholder="Your Name" required>
+
+                <input type="email" placeholder="Your Email" required>
+
+                <input type="text" placeholder="Subject" required>
+
+                <textarea placeholder="Write your message here..." required></textarea>
+
+                <button type="submit">SEND MESSAGE ✧</button>
+
+            </form>
+        </div>
+    </section>
+
+
+    <!-- ================= CONTACT ================= -->
+
+    <section class="extra-page contact-extra" id="contact">
+
+        <div class="extra-heading">
+            <h2>Contact Us</h2>
+            <div class="gold-decoration">
+                <span></span><b>✿</b><span></span>
+            </div>
+            <p>WE ARE ALWAYS HERE FOR YOU</p>
+        </div>
+
+        <div class="extra-contact">
+
+            <div class="extra-contact-card">
+                <span>✉</span>
+                <h3>Email Address</h3>
+                <p>info@sheabeauty.com</p>
+            </div>
+
+            <div class="extra-contact-card">
+                <span>☎</span>
+                <h3>Phone Number</h3>
+                <p>+218 00 000 0000</p>
+            </div>
+
+            <div class="extra-contact-card">
+                <span>⌖</span>
+                <h3>Our Location</h3>
+                <p>Libya</p>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="extra-footer">
+
+        <h2>SHEA BEAUTY</h2>
+
+        <div class="gold-decoration">
+            <span></span><b>✿</b><span></span>
+        </div>
+
+        <p>
+            Natural Beauty • Pure Care • Timeless Elegance
+        </p>
+
+        <p class="footer-description">
+            Thank you for being part of our natural beauty journey. We appreciate your trust and support.
+        </p>
+
+        <div class="footer-bottom">
+            © 2026 Shea Beauty. All Rights Reserved.
+        </div>
+
+    </footer>
+
+
+
+    <script src="script.js" defer></script>
+
+</body>
+
+</html>
